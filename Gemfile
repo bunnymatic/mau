@@ -53,7 +53,9 @@ gem 'typhoeus'
 gem 'vite_rails'
 
 group :test do
-  gem 'capybara'
+  # gem 'capybara'
+  # Fix for https://github.com/teamcapybara/capybara/issues/2865
+  gem 'capybara', git: 'https://github.com/teamcapybara/capybara', branch: 'master'
   gem 'capybara-email'
   gem 'capybara-screenshot'
   gem 'capybara-select-2'
