@@ -1,5 +1,5 @@
 source 'https://rubygems.org'
-ruby '4.0.5'
+ruby '4.0.10'
 
 gem 'actionmailer-text'
 gem 'active_storage_validations'
@@ -53,7 +53,9 @@ gem 'typhoeus'
 gem 'vite_rails'
 
 group :test do
-  gem 'capybara'
+  # gem 'capybara'
+  # Fix for https://github.com/teamcapybara/capybara/issues/2865
+  gem 'capybara', git: 'https://github.com/teamcapybara/capybara', branch: 'master'
   gem 'capybara-email'
   gem 'capybara-screenshot'
   gem 'capybara-select-2'

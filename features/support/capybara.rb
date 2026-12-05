@@ -1,5 +1,5 @@
 require 'selenium/webdriver'
-
+require 'capybara'
 class CapybaraChromeConfig
   def self.chrome_capabilities(headless: false)
     Selenium::WebDriver::Chrome::Options.new.tap do |options|
