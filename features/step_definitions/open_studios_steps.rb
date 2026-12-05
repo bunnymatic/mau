@@ -154,7 +154,12 @@ Then('I see that artist\'s open studios pieces') do
 end
 
 When('I hover over a cms section') do
-  page.all('.section.markdown.editable').first.hover
+  editables = []
+  wait_until do
+    editables += page.all('.section.markdown.editable')
+    editables.any?
+  end
+  editables.first.hover
 end
 
 When('I select every other time slot for the video conference schedule') do
