@@ -70,14 +70,16 @@ end
 
 When /I visit the login page/ do
   visit login_path
+  expect(page).to have_current_path(login_path)
 end
 
 When /I visit the signup page/ do
   visit signup_path
+  expect(page).to have_current_path(signup_path)
 end
 
 When /I sign in with password "(.*?)"/ do |pass|
-  visit login_path
+  step %(I visit the login page)
   fill_in_login_form @artist.login, pass
   click_on 'Sign In'
 end
