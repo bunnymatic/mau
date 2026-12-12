@@ -7,6 +7,13 @@ GIT
       capistrano (>= 3.8)
 
 GIT
+  remote: https://github.com/rcode5/capybara_select2
+  revision: f84923be24b7e3b0eb74c05d0a3d99a690868039
+  branch: chore/fix-tag-selector-for-select2-4.2.0
+  specs:
+    capybara-select-2 (0.5.1)
+
+GIT
   remote: https://github.com/teamcapybara/capybara
   revision: d9ae2d5b49aa0849205a86d2ac104cc4126e42c5
   branch: master
@@ -190,7 +197,6 @@ GEM
     capybara-screenshot (1.0.27)
       capybara (>= 1.0, < 4)
       launchy
-    capybara-select-2 (0.5.1)
     cgi (0.3.7)
     childprocess (5.1.0)
       logger (~> 1.5)
@@ -728,7 +734,7 @@ DEPENDENCIES
   capybara!
   capybara-email
   capybara-screenshot
-  capybara-select-2
+  capybara-select-2!
   cgi (~> 0.3.6)
   connection_pool
   csv

@@ -58,7 +58,7 @@ group :test do
   gem 'capybara', git: 'https://github.com/teamcapybara/capybara', branch: 'master'
   gem 'capybara-email'
   gem 'capybara-screenshot'
-  gem 'capybara-select-2'
+  gem 'capybara-select-2', git: 'https://github.com/rcode5/capybara_select2', branch: 'chore/fix-tag-selector-for-select2-4.2.0'
   gem 'cucumber'
   gem 'cucumber-rails', require: false
   gem 'launchy' # Required to dump the page when running cucumber features
