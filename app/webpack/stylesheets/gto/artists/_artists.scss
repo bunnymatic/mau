@@ -270,9 +270,6 @@
   section {
     font-size: 0.9rem;
     margin-bottom: 20px;
-    &:artist__image {
-      margin-bottom: 40px;
-    }
     &.artist__bio {
       @include transition(max-height 0.3s ease-in-out);
       position: relative;
