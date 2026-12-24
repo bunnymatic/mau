@@ -6,7 +6,7 @@ jQuery.fx.speeds = { slow: 0, fast: 0, _default: 0 };
 
 // gives us jest matchers (instead of vitest default Chai matchers)
 import "@testing-library/jest-dom";
-import { vi } from 'vitest'
+import { vi } from "vitest";
 
 const oldWindowLocation = window.location;
 
@@ -21,6 +21,9 @@ beforeAll(() => {
         configurable: true,
         value: vi.fn(),
       },
+      protocol: { value: "http", writable: true },
+      hostname: { value: "localhost", writable: true },
+      port: { value: 3000, writable: true },
     }
   );
 });
